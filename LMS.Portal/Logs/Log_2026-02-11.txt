@@ -1,0 +1,1 @@
+Password Reset Link : https://localhost:7068/Account/ResetPassword?Email=Saida@gmail.com&Token=CfDJ8DTIY%2FXJGfFImlqubXfuwtQLO4Gi5L3Ir%2B%2Boa5hDPWsQNDyEwYt1Ov%2F8FR5Bi2G5JiQWdEqmR3slI6w65PpMvmLY0eib8gLiV4GWYx43mvPmbbp%2Bp3LlNYu6qZcKxN%2BKjmK2nc3%2F9qaA6NKky%2B5XdrjrwkVrsFlPpmKZslGIqI58JxAGZ4aq59ZZvBie3uwe2bSes36EhzzZT2n1KX3Ei%2BeHvX8KJW42b81LzRG%2Bfvii

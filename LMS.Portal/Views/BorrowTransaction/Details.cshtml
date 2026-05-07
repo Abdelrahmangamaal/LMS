@@ -1,0 +1,72 @@
+﻿@model BorrowTransactionDTO
+@{
+    ViewBag.Title = "Borrow Details";
+}
+<div class="content-wrapper">
+    <div class="content-header">
+        <div class="container-fluid">
+            <div class="row mb-2">
+                <div class="col-sm-6">
+                    <h1 class="m-0">Borrow Details #@Model.Member?.Name</h1>
+                </div>
+                <div class="col-sm-6">
+                    <ol class="breadcrumb float-sm-right">
+                        <li class="breadcrumb-item"><a asp-controller="BorrowTransaction" asp-action="Index">Borrow Card</a></li>
+                        <li class="breadcrumb-item active">Details</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </div>
+    <section class="content">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-xl-12 mb-3">
+                    <label>Book</label>
+                    <input type="text" class="form-control" value="@Model.Book?.Title" disabled />
+                </div>
+                <div class="col-xl-12 mb-3">
+                    <label>Member</label>
+                    <input type="text" class="form-control" value="@Model.Member?.Name" disabled />
+                </div>
+                <div class="col-xl-12 mb-3">
+                    <label>Borrow Date</label>
+                    <input type="datetime-local" class="form-control" asp-for="BorrowDate" disabled />
+                </div>
+                <div class="col-xl-12 mb-3">
+                    <label>Due Date</label>
+                    <input type="datetime-local" class="form-control" asp-for="DueDate" disabled />
+                </div>
+                <div class="col-xl-12 mb-3">
+                    <label>Return Date</label>
+                    <input type="text" class="form-control" value="@(Model.ReturnDate.HasValue? Model.ReturnDate.Value.ToShortDateString() : "Not Returned")" disabled />
+                </div>
+                <div class="col-xl-12 mb-3">
+                    <label>Status</label>
+                    <br />
+                    @if (Model.ReturnDate.HasValue)
+                    {
+                        <span class="badge badge-success">Returned</span>
+                    }
+                    else if (Model.DueDate < DateTime.Now)
+                    {
+                        <span class="badge badge-danger">Overdue</span>
+                    }
+                    else
+                    {
+                        <span class="badge badge-warning">Borrowed</span>
+                    }
+                </div>
+            </div>
+            <div class="text-center mt-3">
+                <a asp-controller="BorrowTransaction" asp-action="Index" class="btn btn-success px-4">Return</a>
+                @if (!Model.ReturnDate.HasValue)
+                {
+                    <a asp-controller="BorrowTransaction" asp-route-id="@Model.Id" asp-action="Update" class="btn btn-warning px-4">Update</a>
+                    <a asp-controller="BorrowTransaction" asp-route-id="@Model.Id" asp-action="Return" class="btn btn-info px-4">Return Book</a>
+                    <a asp-controller="BorrowTransaction" asp-route-id="@Model.Id" asp-action="Delete" class="btn btn-danger px-4">Delete</a>
+                }
+            </div>
+        </div>
+    </section>
+</div>

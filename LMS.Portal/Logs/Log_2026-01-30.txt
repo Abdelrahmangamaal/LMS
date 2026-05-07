@@ -1,0 +1,2 @@
+Cannot insert the value NULL into column 'Description', table 'LMSDB.dbo.BookCategories'; column does not allow nulls. INSERT fails.
+Cannot insert the value NULL into column 'Description', table 'LMSDB.dbo.BookCategories'; column does not allow nulls. INSERT fails.

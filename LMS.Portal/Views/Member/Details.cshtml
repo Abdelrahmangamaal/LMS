@@ -1,0 +1,54 @@
+﻿@model MemberDTO
+@{
+    ViewBag.Title = "Details";
+}
+<!-- Content Wrapper. Contains page content -->
+<div class="content-wrapper">
+    <!-- Content Header (Page header) -->
+    <div class="content-header">
+        <div class="container-fluid">
+            <div class="row mb-2">
+                <div class="col-sm-6">
+                    <h1 class="m-0">Details for Member : @Model.Name </h1>
+                </div><!-- /.col -->
+                <div class="col-sm-6">
+                    <ol class="breadcrumb float-sm-right">
+                        <li class="breadcrumb-item"><a asp-controller="Member" asp-action="Index">Member Card</a></li>
+                        <li class="breadcrumb-item active">Member Details</li>
+                    </ol>
+                </div><!-- /.col -->
+            </div><!-- /.row -->
+        </div><!-- /.container-fluid -->
+    </div>
+    <!-- /.content-header -->
+    <!-- Main content -->
+    <section class="content">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-xl-12 mb-3">
+                    <label>Member Name </label>
+                    <input type="text" class="form-control" placeholder="Enter Member Name" asp-for="Name" disabled />
+                </div>
+                <div class="col-xl-12 mb-3">
+                    <label>Email </label>
+                    <input type="text" class="form-control" placeholder="Enter Member Email" asp-for="Email" disabled />
+                </div>
+                <div class="col-xl-12 mb-3">
+                    <label>Phone </label>
+                    <input type="text" class="form-control" placeholder="Enter Member Phone Number" asp-for="Phone" disabled />
+                </div>
+                <div class="col-xl-12 mb-4">
+                    <label>Membership Date </label>
+                    <input type="datetime-local" class="form-control" asp-for="MembershipDate" disabled />
+                </div>
+            </div>
+            <div class="text-center mt-3">
+                <a asp-controller="Member" asp-action="Index" class="btn btn-primary px-4">Return</a>
+                <a asp-controller="Member" asp-route-id="@Model.Id" asp-action="Update" class="btn btn-warning px-4">Update</a>
+                <a asp-controller="Member" asp-route-id="@Model.Id" asp-action="Delete" class="btn btn-danger px-4">Delete</a>
+            </div>
+        </div><!-- /.container-fluid -->
+    </section>
+    <!-- /.content -->
+</div>
+<!-- /.content-wrapper -->

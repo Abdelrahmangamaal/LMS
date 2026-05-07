@@ -1,0 +1,58 @@
+﻿@model BorrowTransactionDTO
+@{
+    ViewBag.Title = "Return Book";
+}
+
+<div class="content-wrapper">
+    <div class="content-header">
+        <div class="container-fluid">
+            <div class="row mb-2">
+                <div class="col-sm-6">
+                    <h1 class="m-0">Return Book : @Model.Book?.Title</h1>
+                </div>
+                <div class="col-sm-6">
+                    <ol class="breadcrumb float-sm-right">
+                        <li class="breadcrumb-item"><a asp-controller="BorrowTransaction" asp-action="Index">Borrow Card</a></li>
+                        <li class="breadcrumb-item active">Return</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="content">
+        <div class="container-fluid">
+            <form class="form-group" asp-controller="BorrowTransaction" asp-action="Return" method="post">
+                <input type="hidden" asp-for="Id" />
+                <input type="hidden" asp-for="IsActive" />
+                <input type="hidden" asp-for="CreatedOn" />
+                <input type="hidden" asp-for="BookId" />
+                <input type="hidden" asp-for="MemberId" />
+                <input type="hidden" asp-for="BorrowDate" />
+                <input type="hidden" asp-for="DueDate" />
+                <div class="row">
+                    <div class="col-xl-12 mb-3">
+                        <label>Book</label>
+                        <input type="text" class="form-control" value="@Model.Book?.Title" readonly />
+                    </div>
+                    <div class="col-xl-12 mb-3">
+                        <label>Member</label>
+                        <input type="text" class="form-control" value="@Model.Member?.Name" readonly />
+                    </div>
+                    <div class="col-xl-12 mb-3">
+                        <label>Borrow Date</label>
+                        <input type="datetime-local" class="form-control" asp-for="BorrowDate" readonly />
+                    </div>
+                    <div class="col-xl-12 mb-3">
+                        <label>Due Date</label>
+                        <input type="datetime-local" class="form-control" asp-for="DueDate" readonly />
+                    </div>
+                </div>
+                <div class="text-center mt-3">
+                    <input type="submit" value="Confirm Return" class="btn btn-success px-4" />
+                    <a asp-controller="BorrowTransaction" asp-action="Index" class="btn btn-primary px-4">Cancel</a>
+                </div>
+            </form>
+        </div>
+    </section>
+</div>

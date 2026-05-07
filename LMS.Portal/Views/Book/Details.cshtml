@@ -1,0 +1,54 @@
+﻿@model BookDto
+@{
+    ViewBag.Title = "Book Details";
+}
+<!-- Content Wrapper. Contains page content -->
+<div class="content-wrapper">
+    <!-- Content Header (Page header) -->
+    <div class="content-header">
+        <div class="container-fluid">
+            <div class="row mb-2">
+                <div class="col-sm-6">
+                    <h1 class="m-0">Details for @Model.Title </h1>
+                </div><!-- /.col -->
+                <div class="col-sm-6">
+                    <ol class="breadcrumb float-sm-right">
+                        <li class="breadcrumb-item"><a asp-controller="Book" asp-action="Index">Book Card</a></li>
+                        <li class="breadcrumb-item active">Book Details</li>
+                    </ol>
+                </div><!-- /.col -->
+            </div><!-- /.row -->
+        </div><!-- /.container-fluid -->
+    </div>
+    <!-- /.content-header -->
+    <!-- Main content -->
+    <section class="content">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-xl-12">
+                    <label>Book Title </label>
+                    <input type="text" class="form-control" disabled asp-for="Title" />
+                </div>
+                <div class="col-xl-12">
+                    <label>Book Author </label>
+                    <input type="text" class="form-control" disabled asp-for="Author" />
+                </div>
+                <div class="col-xl-12">
+                    <label>Book Rate </label>
+                    <input type="number" class="form-control" disabled asp-for="Rate" />
+                </div>
+                <div class="col-xl-12">
+                    <label>Book Category </label>
+                    <input type="text" class="form-control" disabled asp-for="Category.Name" />
+                </div>
+            </div>
+            <center>
+                <a asp-controller="Category" asp-action="Index" class="btn btn-primary">Return</a>
+                <a asp-controller="Category" asp-route-id="@Model.Id" asp-action="Update" class="btn btn-warning">Update</a>
+                <a asp-controller="Category" asp-route-id="@Model.Id" asp-action="Delete" class="btn btn-danger">Delete</a>
+            </center>
+        </div><!-- /.container-fluid -->
+    </section>
+    <!-- /.content -->
+</div>
+<!-- /.content-wrapper -->

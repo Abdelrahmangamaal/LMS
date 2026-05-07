@@ -1,0 +1,62 @@
+﻿@model BookDto
+@{
+    ViewBag.Title = "Delete Book";
+}
+
+<!-- Content Wrapper. Contains page content -->
+<div class="content-wrapper">
+    <!-- Content Header (Page header) -->
+    <div class="content-header">
+        <div class="container-fluid">
+            <div class="row mb-2">
+                <div class="col-sm-6">
+                    <h1 class="m-0">Delete @Model.Title </h1>
+                </div><!-- /.col -->
+                <div class="col-sm-6">
+                    <ol class="breadcrumb float-sm-right">
+                        <li class="breadcrumb-item"><a asp-controller="Book" asp-action="Index">Book Card</a></li>
+                        <li class="breadcrumb-item active">Delete Book</li>
+                    </ol>
+                </div><!-- /.col -->
+            </div><!-- /.row -->
+        </div><!-- /.container-fluid -->
+    </div>
+    <!-- /.content-header -->
+    <!-- Main content -->
+    <section class="content">
+        <div class="container-fluid">
+            <form class="form-group" asp-controller="Book" asp-action="Delete" method="post">
+                <div class="row">
+                    <div class="col-xl-12">
+                        <label>Book Title </label>
+                        <input type="text" class="form-control" readonly asp-for="Title" />
+                    </div>
+                    <div class="col-xl-12">
+                        <label>Book Author </label>
+                        <input type="text" class="form-control" readonly asp-for="Author" />
+                    </div>
+                    <div class="col-xl-12">
+                        <label>Book Rate </label>
+                        <input type="number" class="form-control" readonly asp-for="Rate" />
+                    </div>
+                    <div class="col-xl-12">
+                        <label>Book Category</label>
+                        <input type="text" class="form-control" readonly value="@Model.Category.Name" />
+                    </div>
+                    <input type="hidden" asp-for="CategoryId" />
+                    <div class="custom-control custom-switch">
+                        <input type="checkbox" class="custom-control-input" id="switch1" asp-for="IsActive">
+                        <label class="custom-control-label" for="switch1">Is Active</label>
+                    </div>
+                </div>
+                <center>
+                    <input type="submit" value="De-Activate" class="btn btn-danger" />
+                    <a asp-controller="Book" asp-action="Index" class="btn btn-primary">Cancle</a>
+                </center>
+            </form>
+
+        </div><!-- /.container-fluid -->
+    </section>
+    <!-- /.content -->
+</div>
+<!-- /.content-wrapper -->

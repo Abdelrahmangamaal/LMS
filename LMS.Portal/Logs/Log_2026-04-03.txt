@@ -1,0 +1,1 @@
+Password Reset Link : https://localhost:7068/Account/ResetPassword?Email=mostafa@gmail.com&Token=CfDJ8DTIY%2FXJGfFImlqubXfuwtRLSSMf2SzlZzmBqr06q%2FEqHLBRUOjivCgjAVnY0HaUjML6SVcoXd5lqyw4%2FuxC9IYHo%2F%2B2J6XXX%2FVWho5UtwJbFtmMXKVwIFhcX6sBSlk%2FhvVQQRjBxxhb4o0MxlXW8B5QYvOO3eu%2BML2hILiXRI%2FdcKNcA140ZwJgAcarFrmjPRabeSVVOlPL4Kh8Zb7arVLxvak5tJv6GhSSgz3N7odj

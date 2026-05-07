@@ -1,0 +1,14 @@
+G:\cls_asp.net_course\Workshop\LMS.DAL\bin\Debug\net8.0\LMS.DAL.deps.json
+G:\cls_asp.net_course\Workshop\LMS.DAL\bin\Debug\net8.0\LMS.DAL.dll
+G:\cls_asp.net_course\Workshop\LMS.DAL\bin\Debug\net8.0\LMS.DAL.pdb
+G:\cls_asp.net_course\Workshop\LMS.DAL\obj\Debug\net8.0\LMS.DAL.GeneratedMSBuildEditorConfig.editorconfig
+G:\cls_asp.net_course\Workshop\LMS.DAL\obj\Debug\net8.0\LMS.DAL.AssemblyInfoInputs.cache
+G:\cls_asp.net_course\Workshop\LMS.DAL\obj\Debug\net8.0\LMS.DAL.AssemblyInfo.cs
+G:\cls_asp.net_course\Workshop\LMS.DAL\obj\Debug\net8.0\LMS.DAL.csproj.CoreCompileInputs.cache
+G:\cls_asp.net_course\Workshop\LMS.DAL\obj\Debug\net8.0\LMS.DAL.dll
+G:\cls_asp.net_course\Workshop\LMS.DAL\obj\Debug\net8.0\refint\LMS.DAL.dll
+G:\cls_asp.net_course\Workshop\LMS.DAL\obj\Debug\net8.0\LMS.DAL.pdb
+G:\cls_asp.net_course\Workshop\LMS.DAL\obj\Debug\net8.0\ref\LMS.DAL.dll
+G:\cls_asp.net_course\Workshop\LMS.DAL\bin\Debug\net8.0\LMS.DAL.runtimeconfig.json
+G:\cls_asp.net_course\Workshop\LMS.DAL\obj\Debug\net8.0\LMS.DAL.csproj.AssemblyReference.cache
+G:\cls_asp.net_course\Workshop\LMS.DAL\obj\Debug\net8.0\LMS.DAL.genruntimeconfig.cache
